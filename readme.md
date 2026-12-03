@@ -1,12 +1,15 @@
 # EthBridge —— 多协议工业通信桥接板
 
-> **完整技术文档（含电源计算、电路原理分析、引脚规划与调试记录）**：  
-> 👉 [EthBridge 硬件详细文档（个人 Wiki）](https://wiki.qryy.fun/finished/ethbridge/hardware)
->
-> **源码与工程仓库（`.eprj3` 工程、BOM、交互式位号图、CubeMX `.ioc`）**：  
-> 👉 [GitHub · EthBridge_Hardware](https://github.com/BaLuoBiYa/EthBridge_Hardware)
->
+> **完整技术文档**：  
+> 👉 [个人wiki · EthBridge 详细文档](https://wiki.qryy.fun/finished/ethbridge)
+
+> **源码与工程仓库**：  
+👉 [硬件工程（Github · EthBridge_Hardware）](https://github.com/BaLuoBiYa/EthBridge_Hardware) \
+👉 [下位机固件（Github · EthBridge_Firmware）](https://github.com/BaLuoBiYa/EthBridge_Firmware) \
+👉 [上位机驱动（Github · EthBridge_Driver）](https://github.com/BaLuoBiYa/EthBridge_Driver)
+
 > **打样与贴片说明**：本项目 BOM 已针对 SMT 贴片进行优化，尽量选用立创基础库元件，减少换料费。  
+
 > **特别鸣谢**：板载电源部分全部采用 MPS 芯源解决方案，非常感谢 **MPS 大学计划** 对本项目的大力支持。
 
 ---
@@ -35,7 +38,7 @@ EthBridge 是一块面向机器人与工业控制场景的紧凑型通信桥接�
 ## 二、电源方案与实测表现
 
 板载电源采用三级分域设计：
-1. **大功率可调 Buck（`MP9931GR-Z`）**：通过 `VR1`（5 kΩ 电位器）可将输出 `VPC` 整定在 **10.7 V ~ 21.2 V**（典型 19 V 给上位机/工控机供电），由 MCU `EN_PC` 引脚控制通断。
+1. **大功率可调 Buck（`MP9931GR-Z`）**：通过 `VR1`（5 kΩ 电位器）可将输出 `VPC` 在 **10.7 V ~ 21.2 V**（典型 19 V 给上位机/工控机供电）之间调整，由 MCU `EN_PC` 引脚控制通断。
 2. **系统 5V 降压（`MP9943GQ-Z`）**：为总线收发器、功放、RGB 灯及后级 LDO 供电。
 3. **三域独立 3.3V LDO（3× `MP20045DQ-33-LF-P`）**：分别为 **MCU 域（`H5_3V3`）**、**EtherCAT 域（`CAT_3V3`）**、**以太网 PHY 域（`ETH_3V3`）** 独立供电并配合磁珠滤波，降低数字与高速模拟链路间的电源串扰。
 
@@ -43,7 +46,7 @@ EthBridge 是一块面向机器人与工业控制场景的紧凑型通信桥接�
 | :---: | :---: | :---: |
 | ![可调输出空载功耗](https://raw.githubusercontent.com/BaLuoBiYa/EthBridge_Hardware/master/doc/%E7%A9%BA%E8%BD%BD%E5%8A%9F%E8%80%97.jpg) | ![可调输出满载功耗](https://raw.githubusercontent.com/BaLuoBiYa/EthBridge_Hardware/master/doc/%E6%BB%A1%E8%BD%BD%E5%8A%9F%E8%80%97.jpg) | ![电子负载19V5A测试](https://raw.githubusercontent.com/BaLuoBiYa/EthBridge_Hardware/master/doc/%E7%94%B5%E5%AD%90%E8%B4%9F%E8%BD%BD.jpg) |
 
-> 24 V 直流输入、可调输出整定 19.00 V / 5 A 恒流带载（实测输出 **94.94 W**）时，整板输入 **98.86 W**（整机空载 **1.223 W**），含板载系统供电在内的整机效率约 **96.0%**，扣除静态功耗后 Buck 级转换效率约 **97.2%**。
+> 24 V 直流输入，可调输出设定为 19.00 V / 5 A 恒流负载（实测输出 **94.94 W**）时，整板输入 **98.86 W**（整机空载 **1.223 W**），含板载系统供电在内的整机效率约 **96.0%**，扣除静态功耗后 Buck 级转换效率约 **97.2%**。
 
 | 19V 空载纹波 | 19V 满载纹波 |
 | :---: | :---: |
