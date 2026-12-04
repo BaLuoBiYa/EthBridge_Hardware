@@ -16,7 +16,7 @@
 
 ## 一、项目简介与核心规格
 
-![EthBridge 实物概览](https://raw.githubusercontent.com/BaLuoBiYa/EthBridge_Hardware/master/doc/cover_23x16.jpg)
+![EthBridge 实物概览](https://wiki.qryy.fun/assets/DJ1cRtCvR/zheng-ti.webp)
 
 EthBridge 是一块面向机器人与工业控制场景的紧凑型通信桥接与配电板（**90.0 mm × 70.0 mm，4 层板**），单板集成 **双口 EtherCAT 菊花链、百兆以太网、4 路 RS-485、2 路 CAN FD** 以及 **可调大功率受控电源输出**，全接口均配备 ESD / TVS 防护。
 
@@ -44,21 +44,21 @@ EthBridge 是一块面向机器人与工业控制场景的紧凑型通信桥接�
 
 | 空载输入功耗（24.00V / 0.051A，1.223W） | 满载输入功耗（24.00V / 4.121A，98.86W） | 电子负载输出（19.00V / 4.99A，94.94W） |
 | :---: | :---: | :---: |
-| ![可调输出空载功耗](https://raw.githubusercontent.com/BaLuoBiYa/EthBridge_Hardware/master/doc/%E7%A9%BA%E8%BD%BD%E5%8A%9F%E8%80%97.jpg) | ![可调输出满载功耗](https://raw.githubusercontent.com/BaLuoBiYa/EthBridge_Hardware/master/doc/%E6%BB%A1%E8%BD%BD%E5%8A%9F%E8%80%97.jpg) | ![电子负载19V5A测试](https://raw.githubusercontent.com/BaLuoBiYa/EthBridge_Hardware/master/doc/%E7%94%B5%E5%AD%90%E8%B4%9F%E8%BD%BD.jpg) |
+| ![可调输出空载功耗](https://wiki.qryy.fun/assets/RyDqjrRdg/kong-zai-gong-hao.webp) | ![可调输出满载功耗](https://wiki.qryy.fun/assets/RyDqjrRdg/man-zai-gong-hao.webp) | ![电子负载19V5A测试](https://wiki.qryy.fun/assets/RyDqjrRdg/dian-zi-fu-zai.webp) |
 
 > 24 V 直流输入，可调输出设定为 19.00 V / 5 A 恒流负载（实测输出 **94.94 W**）时，整板输入 **98.86 W**（整机空载 **1.223 W**），含板载系统供电在内的整机效率约 **96.0%**，扣除静态功耗后 Buck 级转换效率约 **97.2%**。
 
 | 19V 空载纹波 | 19V 满载纹波 |
 | :---: | :---: |
-| ![19V空载纹波](https://raw.githubusercontent.com/BaLuoBiYa/EthBridge_Hardware/master/doc/19V%E7%A9%BA%E8%BD%BD.png) | ![19V满载纹波](https://raw.githubusercontent.com/BaLuoBiYa/EthBridge_Hardware/master/doc/19%E6%BB%A1%E8%BD%BD.png) |
+| ![19V空载纹波](https://wiki.qryy.fun/assets/RyDqjrRdg/19vkong-zai.webp) | ![19V满载纹波](https://wiki.qryy.fun/assets/RyDqjrRdg/19man-zai.webp) |
 
 | 5V 电源纹波 | 3.3V LDO 纹波 |
 | :---: | :---: |
-| ![5V电源纹波](https://raw.githubusercontent.com/BaLuoBiYa/EthBridge_Hardware/master/doc/5V%E7%BA%B9%E6%B3%A2.png) | ![3.3V LDO纹波](https://raw.githubusercontent.com/BaLuoBiYa/EthBridge_Hardware/master/doc/LDO%E7%BA%B9%E6%B3%A2.png) |
+| ![5V电源纹波](https://wiki.qryy.fun/assets/RyDqjrRdg/5vwen-bo.webp) | ![3.3V LDO纹波](https://wiki.qryy.fun/assets/RyDqjrRdg/ldowen-bo.webp) |
 
 | 电源局部热成像（最高 65.66°C） | 满载 40 min 整板热成像（最高 69.47°C） |
 | :---: | :---: |
-| ![电源局部热成像](https://raw.githubusercontent.com/BaLuoBiYa/EthBridge_Hardware/master/doc/%E7%94%B5%E6%BA%90.png) | ![满载40min整板热成像](https://raw.githubusercontent.com/BaLuoBiYa/EthBridge_Hardware/master/doc/%E6%BB%A1%E8%BD%BD40min_%E6%95%B4%E4%BD%93.png) |
+| ![电源局部热成像](https://wiki.qryy.fun/assets/RyDqjrRdg/dian-yuan.webp) | ![满载40min整板热成像](https://wiki.qryy.fun/assets/RyDqjrRdg/man-zai-40min-zheng-ti.webp) |
 
 ---
 
